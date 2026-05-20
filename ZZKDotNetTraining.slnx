@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ADO.NetCRUD/ADO.NetCRUD.csproj" />
+  <Project Path="DapperExample/DapperExample.csproj" />
+  <Project Path="ZZKDotNetTraining/ZZKDotNetTraining.csproj" />
+</Solution>
